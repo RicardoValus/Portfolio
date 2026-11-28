@@ -1,6 +1,7 @@
 export interface SiteConfig {
   name: string;
   contactEmail: string;
+  whatsappPhone: string;
   whatsappUrl: string;
   linkedin: string;
   github: string;
@@ -9,10 +10,15 @@ export interface SiteConfig {
   googleAnalyticsId: string;
 }
 
+const WHATSAPP_PHONE = '5542999763806';
+const WHATSAPP_MESSAGE =
+  'Olá Ricardo! Vi seu portfólio (ricardomedlovalus.com.br) e gostaria de conversar com você';
+
 export const siteConfig: SiteConfig = {
   name: 'Ricardo Medlo Valus',
   contactEmail: 'ricardovalus.dev@gmail.com',
-  whatsappUrl: 'https://wa.me/5542999763806',
+  whatsappPhone: WHATSAPP_PHONE,
+  whatsappUrl: `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`,
   linkedin: 'https://www.linkedin.com/in/ricardo-medlo-valus-a35429215',
   github: 'https://github.com/RicardoValus',
   cvUrl: '/assets/curriculo-ricardo-medlo-valus.pdf',

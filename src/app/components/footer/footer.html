@@ -4,12 +4,21 @@
     <div class="footer-links">
       <a
         class="icon-link"
+        [href]="site.whatsappUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp"
+      >
+        <app-icon name="siWhatsapp"></app-icon>
+      </a>
+      <a
+        class="icon-link"
         [href]="site.linkedin"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="LinkedIn"
       >
-        <span aria-hidden="true">in</span>
+        <app-icon name="linkedin"></app-icon>
       </a>
       <a
         class="icon-link"
