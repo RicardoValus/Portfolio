@@ -235,13 +235,16 @@ mat-card.project-card {
   margin-bottom: 1.75rem;
 }
 
-.contact-whatsapp {
-  gap: 0.45rem;
+.contact-whatsapp .mdc-button__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .contact-whatsapp app-icon {
   font-size: 1.15rem;
   flex-shrink: 0;
+  line-height: 1;
 }
 
 .contact-list {
