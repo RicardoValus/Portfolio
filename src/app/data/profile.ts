@@ -7,7 +7,7 @@ export interface Profile {
 }
 
 export const profile: Profile = {
-  headline: 'Desenvolvedor Angular & Ionic · Web e Mobile',
+  headline: 'Dev Angular & Ionic · Web e Mobile',
   location: 'Turvo, Paraná',
   valueProp:
     'Crio interfaces web e aplicativos móveis com Angular e Ionic, da tela à integração com APIs e recursos nativos.',
