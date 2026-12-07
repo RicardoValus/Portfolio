@@ -1,0 +1,43 @@
+<article class="seo-page">
+  <section class="section">
+    <p class="section-kicker">{{ page.eyebrow }}</p>
+    <h1 class="section-title">{{ page.h1 }}</h1>
+    <p class="seo-lede">{{ page.lede }}</p>
+    <div class="seo-actions">
+      <a matButton="filled" href="/#contato">Falar comigo</a>
+      <a matButton="outlined" [href]="site.whatsappUrl" target="_blank" rel="noopener noreferrer">
+        WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="seo-subtitle">Para quem é</h2>
+    <p>{{ page.audience }}</p>
+
+    <h2 class="seo-subtitle">O que entra no trabalho</h2>
+    <ul class="seo-list">
+      @for (item of page.delivers; track item) {
+        <li>{{ item }}</li>
+      }
+    </ul>
+
+    <h2 class="seo-subtitle">Projetos relacionados</h2>
+    <div class="seo-cards">
+      @for (example of page.examples; track example.href) {
+        <article class="seo-card">
+          <h3><a [routerLink]="example.href">{{ example.name }}</a></h3>
+          <p>{{ example.text }}</p>
+        </article>
+      }
+    </div>
+
+    <h2 class="seo-subtitle">Páginas relacionadas</h2>
+    <ul class="seo-links">
+      @for (link of page.related; track link.href) {
+        <li><a [href]="link.href">{{ link.label }}</a></li>
+      }
+      <li><a href="/#projetos">Ver todos os projetos</a></li>
+    </ul>
+  </section>
+</article>

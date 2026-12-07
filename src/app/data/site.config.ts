@@ -27,13 +27,13 @@ export const siteConfig: SiteConfig = {
 };
 
 export const navItems = [
-  { id: 'sobre', label: 'Sobre' },
-  { id: 'experiencia', label: 'Experiência' },
-  { id: 'projetos', label: 'Projetos' },
-  { id: 'stack', label: 'Stack' },
-  { id: 'formacao', label: 'Formação' },
-  { id: 'biblioteca', label: 'Biblioteca' },
-  { id: 'contato', label: 'Contato' },
+  { id: 'sobre', label: 'Sobre', href: '/#sobre' },
+  { id: 'experiencia', label: 'Experiência', href: '/#experiencia' },
+  { id: 'projetos', label: 'Projetos', href: '/#projetos' },
+  { id: 'stack', label: 'Stack', href: '/#stack' },
+  { id: 'formacao', label: 'Formação', href: '/#formacao' },
+  { id: 'biblioteca', label: 'Biblioteca', href: '/#biblioteca' },
+  { id: 'contato', label: 'Contato', href: '/#contato' },
 ] as const;
 
 export type NavItem = (typeof navItems)[number];

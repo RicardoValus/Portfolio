@@ -7,33 +7,13 @@ import {
   inject,
   PLATFORM_ID,
 } from '@angular/core';
-import { About } from './components/about/about';
-import { Contact } from './components/contact/contact';
-import { Education } from './components/education/education';
-import { Experience } from './components/experience/experience';
+import { RouterOutlet } from '@angular/router';
 import { Footer } from './components/footer/footer';
 import { Header } from './components/header/header';
-import { Hero } from './components/hero/hero';
-import { Library } from './components/library/library';
-import { Metrics } from './components/metrics/metrics';
-import { Projects } from './components/projects/projects';
-import { Stack } from './components/stack/stack';
 
 @Component({
   selector: 'app-root',
-  imports: [
-    Header,
-    Hero,
-    Metrics,
-    About,
-    Experience,
-    Projects,
-    Stack,
-    Education,
-    Library,
-    Contact,
-    Footer,
-  ],
+  imports: [RouterOutlet, Header, Footer],
   changeDetection: ChangeDetectionStrategy.OnPush,
   templateUrl: './app.html',
   styleUrl: './app.scss',

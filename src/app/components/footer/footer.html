@@ -1,5 +1,5 @@
 <footer class="site-footer">
-  <div class="footer-bar">
+  <div class="footer-bar footer-bar-main">
     <p class="copyright">© {{ year }} {{ site.name }}</p>
     <div class="footer-links">
       <a
@@ -30,5 +30,13 @@
         <app-icon name="siGithub"></app-icon>
       </a>
     </div>
+  </div>
+  <div class="footer-bar footer-seo">
+    <p class="footer-label">Especialidades</p>
+    <ul class="footer-seo-links">
+      @for (page of intentPages; track page.path) {
+        <li><a [href]="page.path">{{ page.linkLabel }}</a></li>
+      }
+    </ul>
   </div>
 </footer>

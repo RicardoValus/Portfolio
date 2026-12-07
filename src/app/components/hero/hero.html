@@ -5,9 +5,16 @@
   <h1 class="hero-title">{{ site.name }}</h1>
   <p class="hero-headline">{{ profile.headline }}</p>
   <p class="hero-location">{{ profile.location }}</p>
-  <p class="hero-lead">{{ profile.valueProp }}</p>
+  <p class="hero-lead">
+    {{ profile.valueProp }} Veja também
+    <a href="/desenvolvedor-angular">Angular</a>,
+    <a href="/desenvolvedor-ionic">Ionic</a>,
+    <a href="/aplicativos-mobile">apps mobile</a>
+    e
+    <a href="/desenvolvimento-web">web e APIs</a>.
+  </p>
   <div class="hero-actions">
-    <a matButton="filled" href="#projetos">Ver projetos</a>
+    <a matButton="filled" href="/#projetos">Ver projetos</a>
     <a matButton="outlined" [href]="site.cvUrl" download>Baixar currículo</a>
     <button matButton="outlined" type="button" [matMenuTriggerFor]="contactMenu">
       Falar comigo

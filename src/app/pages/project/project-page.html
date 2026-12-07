@@ -1,0 +1,63 @@
+<article class="seo-page">
+  <section class="section">
+    <p class="section-kicker">{{ project.category }}</p>
+    <h1 class="section-title">{{ project.name }}</h1>
+    @if (badges.length > 0) {
+      <div class="card-badges">
+        @for (badge of badges; track badge) {
+          <app-project-badge [kind]="badge" />
+        }
+      </div>
+    }
+    <p class="seo-lede">{{ project.description }}</p>
+    <div class="seo-actions">
+      <a matButton="filled" href="/#contato">Falar sobre um projeto</a>
+      <a matButton="outlined" href="/#projetos">Voltar aos projetos</a>
+    </div>
+  </section>
+
+  <section class="section">
+    @if (showScreenshot) {
+      <div class="seo-shot">
+        <img
+          [ngSrc]="project.screenshot"
+          [width]="shotWidth"
+          [height]="shotHeight"
+          [alt]="'Tela do projeto ' + project.name"
+          priority
+        />
+      </div>
+    }
+
+    <h2 class="seo-subtitle">Stack</h2>
+    @if (project.stack.length > 0) {
+      <ul class="stack-list">
+        @for (item of project.stack; track item.label) {
+          <li>
+            <app-stack-chip [item]="item" />
+          </li>
+        }
+      </ul>
+    }
+
+    @if (links.length > 0) {
+      <h2 class="seo-subtitle">Links</h2>
+      <ul class="seo-links">
+        @for (link of links; track link.label) {
+          <li>
+            <a [href]="link.href" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+          </li>
+        }
+      </ul>
+    }
+
+    @if (relatedIntents.length > 0) {
+      <h2 class="seo-subtitle">Relacionado</h2>
+      <ul class="seo-links">
+        @for (page of relatedIntents; track page.path) {
+          <li><a [routerLink]="page.path">{{ page.linkLabel }}</a></li>
+        }
+      </ul>
+    }
+  </section>
+</article>

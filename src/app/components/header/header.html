@@ -1,6 +1,6 @@
 <header class="site-header">
   <div class="header-bar">
-    <a class="brand" href="#topo">RMV</a>
+    <a class="brand" href="/#topo">RMV</a>
     <button
       #menuButton
       type="button"
@@ -18,7 +18,7 @@
     </button>
     <nav id="site-nav" class="site-nav" [class.is-open]="isMenuOpen()" aria-label="Seções">
       @for (item of navItems; track item.id) {
-        <a class="nav-link" [href]="'#' + item.id" (click)="closeMenu()">{{ item.label }}</a>
+        <a class="nav-link" [href]="item.href" (click)="closeMenu()">{{ item.label }}</a>
       }
       <a
         class="icon-link"

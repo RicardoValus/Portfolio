@@ -273,6 +273,36 @@ mat-card.project-card {
   gap: 1rem;
 }
 
+.footer-seo {
+  margin-top: 1.25rem;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.footer-label {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.footer-seo-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-seo-links a {
+  color: var(--color-text);
+  text-underline-offset: 0.15em;
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;
