@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ricardomedlovalus.com.br/</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://ricardomedlovalus.com.br/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/aplicativos-mobile</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/desenvolvedor-angular</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/desenvolvedor-ionic</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/desenvolvimento-web</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/capacitor-phone-call-notification-android</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/correria</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/garimpo</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/grana</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/maintenence_pro</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/meet-seguro</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/rango</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/resenha</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/rockers</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/tasks-project</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://ricardomedlovalus.com.br/projetos/todo-app</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
