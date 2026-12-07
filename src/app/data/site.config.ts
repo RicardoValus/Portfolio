@@ -28,6 +28,7 @@ export const siteConfig: SiteConfig = {
 
 export const navItems = [
   { id: 'sobre', label: 'Sobre', href: '/#sobre' },
+  { id: 'carmelus', label: 'Carmelus', href: '/#carmelus' },
   { id: 'experiencia', label: 'Experiência', href: '/#experiencia' },
   { id: 'projetos', label: 'Projetos', href: '/#projetos' },
   { id: 'stack', label: 'Stack', href: '/#stack' },

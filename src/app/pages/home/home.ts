@@ -1,5 +1,6 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { About } from '../../components/about/about';
+import { Carmelus } from '../../components/carmelus/carmelus';
 import { Contact } from '../../components/contact/contact';
 import { Education } from '../../components/education/education';
 import { Experience } from '../../components/experience/experience';
@@ -17,6 +18,7 @@ import { SeoService } from '../../seo/seo.service';
     Hero,
     Metrics,
     About,
+    Carmelus,
     Experience,
     Projects,
     Stack,

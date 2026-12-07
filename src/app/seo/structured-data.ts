@@ -1,3 +1,4 @@
+import { carmelus } from '../data/carmelus';
 import { education } from '../data/education';
 import { experience } from '../data/experience';
 import { profile, profilePhotoUrl } from '../data/profile';
@@ -8,6 +9,7 @@ import { HOME_DESCRIPTION, HOME_TITLE, OG_IMAGE, SITE_ORIGIN } from './site-meta
 
 const PERSON_ID = `${SITE_ORIGIN}/#person`;
 const WEBSITE_ID = `${SITE_ORIGIN}/#website`;
+const CARMELUS_ID = `${SITE_ORIGIN}/#carmelus`;
 
 interface JsonLdNode {
   [key: string]: unknown;
@@ -49,7 +51,7 @@ function personNode(): JsonLdNode {
       { '@type': 'State', name: 'Paraná' },
       { '@type': 'Country', name: 'Brasil' },
     ],
-    sameAs: [siteConfig.linkedin, siteConfig.github],
+    sameAs: [siteConfig.linkedin, siteConfig.github, carmelus.url],
     knowsAbout: [
       'Angular',
       'Ionic',
@@ -95,6 +97,25 @@ function graph(nodes: JsonLdNode[]): JsonLdNode {
   };
 }
 
+function carmelusNode(): JsonLdNode {
+  return {
+    '@type': 'Organization',
+    '@id': CARMELUS_ID,
+    name: carmelus.name,
+    url: carmelus.url,
+    description: carmelus.lead,
+    slogan: carmelus.tagline,
+    logo: `${SITE_ORIGIN}${carmelus.logo.src}`,
+    founder: { '@id': PERSON_ID },
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Turvo',
+      addressRegion: 'PR',
+      addressCountry: 'BR',
+    },
+  };
+}
+
 export function buildHomeJsonLd(): JsonLdNode {
   const visible = projects.filter((project) => project.visible);
   return graph([
@@ -116,6 +137,7 @@ export function buildHomeJsonLd(): JsonLdNode {
       },
     },
     personNode(),
+    carmelusNode(),
     {
       '@type': 'ItemList',
       '@id': `${SITE_ORIGIN}/#projetos`,

@@ -1,0 +1,49 @@
+<section class="section" id="carmelus" appReveal>
+  <p class="section-kicker">02</p>
+  <h2 class="section-title">Carmelus Sistemas</h2>
+
+  <div class="carmelus-layout">
+    <div class="carmelus-brand">
+      <img
+        class="carmelus-logo"
+        [ngSrc]="company.logo.src"
+        [width]="company.logo.width"
+        [height]="company.logo.height"
+        alt=""
+      />
+      <div>
+        <p class="carmelus-name">{{ company.name }}</p>
+        <p class="carmelus-role">{{ company.role }}</p>
+        <p class="carmelus-tagline">{{ company.tagline }}</p>
+      </div>
+    </div>
+
+    <div class="carmelus-copy">
+      <p>{{ company.lead }}</p>
+      <p>{{ company.place }}</p>
+      <p>{{ company.services }}</p>
+    </div>
+
+    <ul class="carmelus-pillars">
+      @for (pillar of company.pillars; track pillar.label) {
+        <li>
+          <p class="carmelus-pillar-label">{{ pillar.label }}</p>
+          <p>{{ pillar.text }}</p>
+        </li>
+      }
+    </ul>
+
+    <div class="carmelus-actions">
+      @for (link of company.links; track link.href; let index = $index) {
+        <a
+          [matButton]="index === 0 ? 'filled' : 'outlined'"
+          [href]="link.href"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {{ link.label }}
+        </a>
+      }
+    </div>
+  </div>
+</section>
